@@ -318,6 +318,4 @@ unintended impacts.
 
 ------------------------------------------------------------------------
 
-**Project status:** Baseline K-Means model fitted, station-adjusted
-sensitivity analysis completed, reproducibility validation completed,
-and automated tests passed (15/15).
+
